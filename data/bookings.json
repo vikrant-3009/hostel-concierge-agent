@@ -1,0 +1,54 @@
+{
+  "bookings": [
+    {
+      "guest_id": "G001",
+      "guest_name": "Rahul Sharma",
+      "room_number": "305",
+      "booking_status": "CHECKED_IN",
+      "check_in_date": "2026-12-01",
+      "checkout_date": "2026-12-08",
+      "actual_checkout_date": null,
+      "actual_checkout_time": null
+    },
+    {
+      "guest_id": "G002",
+      "guest_name": "Priya Verma",
+      "room_number": "204",
+      "booking_status": "BOOKED",
+      "check_in_date": "2026-12-05",
+      "checkout_date": "2026-12-10",
+      "actual_checkout_date": null,
+      "actual_checkout_time": null
+    },
+    {
+      "guest_id": "G003",
+      "guest_name": "Amit Kumar",
+      "room_number": "101",
+      "booking_status": "CHECKED_OUT",
+      "check_in_date": "2026-11-28",
+      "checkout_date": "2026-12-02",
+      "actual_checkout_date": "2026-12-02",
+      "actual_checkout_time": "10:00"
+    },
+    {
+      "guest_id": "G004",
+      "guest_name": "Neha Singh",
+      "room_number": "302",
+      "booking_status": "BOOKED",
+      "check_in_date": "2026-12-06",
+      "checkout_date": "2026-12-09",
+      "actual_checkout_date": null,
+      "actual_checkout_time": null
+    },
+    {
+      "guest_id": "G005",
+      "guest_name": "Arjun Mehta",
+      "room_number": "401",
+      "booking_status": "CHECKED_IN",
+      "check_in_date": "2026-12-03",
+      "checkout_date": "2026-12-07",
+      "actual_checkout_date": null,
+      "actual_checkout_time": null
+    }
+  ]
+}
