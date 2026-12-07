@@ -30,14 +30,14 @@ async def main():
       print(f"- {tool.name}: {tool.description}")
 
     # Test the read-only booking tool
-    print("\nTesting get_my_booking:")
+    # print("\nTesting get_my_booking:")
 
-    result = await client.call_tool(
-        "get_my_booking",
-        {}
-    )
+    # result = await client.call_tool(
+    #     "get_my_booking",
+    #     {}
+    # )
 
-    print(result)
+    # print(result)
 
 
 if __name__ == "__main__":
