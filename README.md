@@ -1,5 +1,7 @@
 # Sunrise Hostel Concierge Agent
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/vikrant-3009-hostel-concierge-agent-vyu68p?v=990bf7f4bd5aa90cf853a992a3ad711d)](https://m8ven.ai/mcp/vikrant-3009-hostel-concierge-agent-vyu68p?s=readme)
+
 ## 1. Project Overview
 
 Sunrise Hostel Concierge is a single-agent AI application that helps logged-in hostel guests with booking information, check-in, and checkout requests.
